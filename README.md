@@ -2,6 +2,11 @@
 
 A full-stack web application that provides AI-powered data insights for small businesses. Upload your sales CSV files and get intelligent analysis, visualizations, and actionable recommendations.
 
+## 🌐 Live Demo
+
+- **Frontend:** [Deploy on Vercel](https://vercel.com/new/clone?repository-url=https://github.com/Unnaiiss/Eda-agent)
+- **Backend:** See [DEPLOYMENT.md](DEPLOYMENT.md) for full deployment guide
+
 ## 🚀 Features
 
 - **CSV Upload & Analysis** - Upload sales data and get instant statistical summaries
